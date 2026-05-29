@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Four Elements — Chile, distilled.</title>
+  <meta name="description" content="Quiet, exacting journeys across the four landscapes of Chile — Patagonia, Atacama, the Pacific, and the Lakes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0F15'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Cormorant Garamond, serif' font-size='20' fill='%23F5F2EC'%3EF%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav" aria-label="Primary">
+  <div class="nav-left">
+    <button class="nav-menu-trigger" id="menuOpen" aria-label="Open menu">
+      <span class="lines"><span></span><span></span></span>
+      <span data-i18n-en="Menu" data-i18n-es="Menú">Menu</span>
+    </button>
+    <a href="#journeys" class="nav-menu-trigger" style="display:none;" data-desktop-link>
+      <span data-i18n-en="Journeys" data-i18n-es="Viajes">Journeys</span>
+    </a>
+  </div>
+
+  <a href="#" class="nav-brand" aria-label="Four Elements Chile">
+    FOUR ELEMENTS
+    <span class="small" data-i18n-en="Chile · Est. 2018" data-i18n-es="Chile · Desde 2018">Chile · Est. 2018</span>
+  </a>
+
+  <div class="nav-right">
+    <div class="nav-tools">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language">EN · ES</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☾</button>
+    </div>
+    <a href="#contact" class="btn-ghost-sm" data-i18n-en="Contact Us" data-i18n-es="Contacto">Contact Us</a>
+    <a href="#contact" class="btn-solid-sm" data-i18n-en="Plan a Journey" data-i18n-es="Planificar">Plan a Journey</a>
+  </div>
+</nav>
+
+<!-- ============ FULL MENU PANEL ============ -->
+<aside class="menu-panel" id="menuPanel" aria-hidden="true">
+  <button class="menu-close" id="menuClose">✕ <span data-i18n-en="Close" data-i18n-es="Cerrar">Close</span></button>
+  <div class="menu-grid">
+    <div class="menu-col">
+      <h4 data-i18n-en="Landscapes" data-i18n-es="Paisajes">Landscapes</h4>
+      <ul>
+        <li><a href="#journeys" data-i18n-en="Patagonia" data-i18n-es="Patagonia">Patagonia</a></li>
+        <li><a href="#journeys" data-i18n-en="Atacama" data-i18n-es="Atacama">Atacama</a></li>
+        <li><a href="#journeys" data-i18n-en="The Lakes" data-i18n-es="Los Lagos">The Lakes</a></li>
+        <li><a href="#journeys" data-i18n-en="The Pacific" data-i18n-es="El Pacífico">The Pacific</a></li>
+        <li><a href="#journeys" data-i18n-en="Easter Island" data-i18n-es="Isla de Pascua">Easter Island</a></li>
+      </ul>
+    </div>
+    <div class="menu-col">
+      <h4 data-i18n-en="Adventures" data-i18n-es="Aventuras">Adventures</h4>
+      <ul>
+        <li><a href="#adventures" data-i18n-en="Trekking" data-i18n-es="Senderismo">Trekking</a></li>
+        <li><a href="#adventures" data-i18n-en="Stargazing" data-i18n-es="Astronomía">Stargazing</a></li>
+        <li><a href="#adventures" data-i18n-en="Wine & Estate" data-i18n-es="Vino y Estancia">Wine &amp; Estate</a></li>
+        <li><a href="#adventures" data-i18n-en="Sea & Surf" data-i18n-es="Mar y Surf">Sea &amp; Surf</a></li>
+        <li><a href="#adventures" data-i18n-en="Volcano & Hot Springs" data-i18n-es="Volcanes y Termas">Volcano &amp; Hot Springs</a></li>
+      </ul>
+    </div>
+    <div class="menu-col">
+      <h4 data-i18n-en="Atelier" data-i18n-es="Estudio">Atelier</h4>
+      <ul>
+        <li><a href="#guides" data-i18n-en="The Guides" data-i18n-es="Los Guías">The Guides</a></li>
+        <li><a href="#manifesto" data-i18n-en="Philosophy" data-i18n-es="Filosofía">Philosophy</a></li>
+        <li><a href="#" data-i18n-en="Journal" data-i18n-es="Diario">Journal</a></li>
+        <li><a href="#" data-i18n-en="Press" data-i18n-es="Prensa">Press</a></li>
+      </ul>
+    </div>
+    <div class="menu-col">
+      <h4 data-i18n-en="Reach Us" data-i18n-es="Contáctenos">Reach Us</h4>
+      <ul>
+        <li><a href="#contact" data-i18n-en="Plan a Journey" data-i18n-es="Planificar un Viaje">Plan a Journey</a></li>
+        <li><a href="#contact" data-i18n-en="Travel Advisors" data-i18n-es="Asesores de Viaje">Travel Advisors</a></li>
+        <li><a href="#contact" data-i18n-en="Private Groups" data-i18n-es="Grupos Privados">Private Groups</a></li>
+        <li><a href="#newsletter" data-i18n-en="Newsletter" data-i18n-es="Boletín">Newsletter</a></li>
+      </ul>
+    </div>
+  </div>
+</aside>
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-label="Patagonia">
+  <div class="hero-image" style="background-image:url('images/hero-patagonia.jpg')"></div>
+  <div class="hero-foot">
+    <span class="hero-location" data-i18n-en="Torres del Paine · Patagonia" data-i18n-es="Torres del Paine · Patagonia">Torres del Paine · Patagonia</span>
+    <span class="hero-scroll" data-i18n-en="Scroll" data-i18n-es="Bajar">Scroll</span>
+  </div>
+</section>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manifesto" id="manifesto">
+  <div class="manifesto-inner">
+    <div class="manifesto-eyebrow"><span data-i18n-en="Four Elements · Est. 2018" data-i18n-es="Four Elements · Desde 2018">Four Elements · Est. 2018</span></div>
+    <p data-i18n-en="A country narrow enough to hold every climate on earth, and quiet enough that you still hear them. We design slow, considered journeys across the four landscapes of Chile."
+       data-i18n-es="Un país lo bastante estrecho para contener todos los climas de la tierra, y lo bastante callado para que aún se les escuche. Diseñamos viajes pausados y meditados por los cuatro paisajes de Chile.">
+      A country narrow enough to hold every climate on earth, and quiet enough that you still hear them. We design slow, considered journeys across the four landscapes of Chile.
+    </p>
+    <span class="manifesto-tag" data-i18n-en="— Aysén · Atacama · Maule · Pacífico" data-i18n-es="— Aysén · Atacama · Maule · Pacífico">— Aysén · Atacama · Maule · Pacífico</span>
+  </div>
+</section>
+
+<!-- ============ ELEMENTS STRIP ============ -->
+<section class="elements" aria-label="The four elements">
+  <div class="container">
+    <div class="elements-grid">
+      <div class="element">
+        <span class="element-num">I — <span data-i18n-en="Earth" data-i18n-es="Tierra">Earth</span></span>
+        <h3 data-i18n-en="Patagonia" data-i18n-es="Patagonia">Patagonia</h3>
+        <p data-i18n-en="Granite towers, gravel passes, and the long silence of the southern steppe." data-i18n-es="Torres de granito, pasos de grava y el largo silencio de la estepa austral.">Granite towers, gravel passes, and the long silence of the southern steppe.</p>
+      </div>
+      <div class="element">
+        <span class="element-num">II — <span data-i18n-en="Air" data-i18n-es="Aire">Air</span></span>
+        <h3 data-i18n-en="Atacama" data-i18n-es="Atacama">Atacama</h3>
+        <p data-i18n-en="The clearest skies on the planet, and the kind of night that recalibrates a person." data-i18n-es="Los cielos más claros del planeta, y la clase de noche que recalibra a una persona.">The clearest skies on the planet, and the kind of night that recalibrates a person.</p>
+      </div>
+      <div class="element">
+        <span class="element-num">III — <span data-i18n-en="Water" data-i18n-es="Agua">Water</span></span>
+        <h3 data-i18n-en="The Pacific" data-i18n-es="El Pacífico">The Pacific</h3>
+        <p data-i18n-en="Cold left-hand swells, fishing villages, and a coastline that goes on for 4,300 km." data-i18n-es="Olas frías rompiendo a la izquierda, caletas de pescadores y una costa de 4.300 km.">Cold left-hand swells, fishing villages, and a coastline that goes on for 4,300 km.</p>
+      </div>
+      <div class="element">
+        <span class="element-num">IV — <span data-i18n-en="Fire" data-i18n-es="Fuego">Fire</span></span>
+        <h3 data-i18n-en="The Lakes" data-i18n-es="Los Lagos">The Lakes</h3>
+        <p data-i18n-en="Active volcanoes, hot springs, and old-growth forests along the Andean spine." data-i18n-es="Volcanes activos, aguas termales y bosques antiguos a lo largo del eje andino.">Active volcanoes, hot springs, and old-growth forests along the Andean spine.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ADVENTURES (dark carousel) ============ -->
+<section class="adventures" id="adventures">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow" data-i18n-en="What you can do" data-i18n-es="Qué puede hacer">What you can do</span>
+        <h2 data-i18n-en="Adventures, considered." data-i18n-es="Aventuras, con criterio.">Adventures, considered.</h2>
+      </div>
+      <div class="section-head-right">
+        <div class="rail-nav">
+          <button class="rail-btn" id="advPrev" aria-label="Previous">←</button>
+          <button class="rail-btn" id="advNext" aria-label="Next">→</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="adv-rail" id="advRail">
+      <a class="adv-card" href="#journeys">
+        <div class="adv-card-img" style="background-image:url('images/hero-patagonia.jpg')">
+          <span class="adv-card-num">01 / 08</span>
+        </div>
+        <div class="adv-card-meta">
+          <span class="adv-card-title" data-i18n-en="The W Circuit" data-i18n-es="El Circuito W">The W Circuit</span>
+          <span class="adv-card-tag" data-i18n-en="5 days · Trek" data-i18n-es="5 días · Trekking">5 days · Trek</span>
+        </div>
+      </a>
+      <a class="adv-card" href="#journeys">
+        <div class="adv-card-img" style="background-image:url('images/atacama-stars.jpg')">
+          <span class="adv-card-num">02 / 08</span>
+        </div>
+        <div class="adv-card-meta">
+          <span class="adv-card-title" data-i18n-en="Atacama Sky" data-i18n-es="Cielo de Atacama">Atacama Sky</span>
+          <span class="adv-card-tag" data-i18n-en="3 nights · Stargaze" data-i18n-es="3 noches · Astronomía">3 nights · Stargaze</span>
+        </div>
+      </a>
+      <a class="adv-card" href="#journeys">
+        <div class="adv-card-img" style="background-image:url('images/villarrica.jpg')">
+          <span class="adv-card-num">03 / 08</span>
+        </div>
+        <div class="adv-card-meta">
+          <span class="adv-card-title" data-i18n-en="Villarrica Ascent" data-i18n-es="Ascenso al Villarrica">Villarrica Ascent</span>
+          <span class="adv-card-tag" data-i18n-en="2 days · Volcano" data-i18n-es="2 días · Volcán">2 days · Volcano</span>
+        </div>
+      </a>
+      <a class="adv-card" href="#journeys">
+        <div class="adv-card-img" style="background-image:url('images/colchagua.jpg')">
+          <span class="adv-card-num">04 / 08</span>
+        </div>
+        <div class="adv-card-meta">
+          <span class="adv-card-title" data-i18n-en="Colchagua Table" data-i18n-es="Mesa de Colchagua">Colchagua Table</span>
+          <span class="adv-card-tag" data-i18n-en="3 days · Estate" data-i18n-es="3 días · Estancia">3 days · Estate</span>
+        </div>
+      </a>
+      <a class="adv-card" href="#journeys">
+        <div class="adv-card-img" style="background-image:url('images/surf-pichilemu.jpg')">
+          <span class="adv-card-num">05 / 08</span>
+        </div>
+        <div class="adv-card-meta">
+          <span class="adv-card-title" data-i18n-en="Pichilemu Left" data-i18n-es="La Izquierda de Pichilemu">Pichilemu Left</span>
+          <span class="adv-card-tag" data-i18n-en="4 days · Surf" data-i18n-es="4 días · Surf">4 days · Surf</span>
+        </div>
+      </a>
+      <a class="adv-card" href="#journeys">
+        <div class="adv-card-img" style="background-image:url('images/patagonia-2.jpg')">
+          <span class="adv-card-num">06 / 08</span>
+        </div>
+        <div class="adv-card-meta">
+          <span class="adv-card-title" data-i18n-en="Lake Pehoé" data-i18n-es="Lago Pehoé">Lake Pehoé</span>
+          <span class="adv-card-tag" data-i18n-en="2 days · Riverside" data-i18n-es="2 días · Ribera">2 days · Riverside</span>
+        </div>
+      </a>
+      <a class="adv-card" href="#journeys">
+        <div class="adv-card-img" style="background-image:url('images/atacama-valley.jpg')">
+          <span class="adv-card-num">07 / 08</span>
+        </div>
+        <div class="adv-card-meta">
+          <span class="adv-card-title" data-i18n-en="Valley of the Moon" data-i18n-es="Valle de la Luna">Valley of the Moon</span>
+          <span class="adv-card-tag" data-i18n-en="Day trip · Desert" data-i18n-es="Día · Desierto">Day trip · Desert</span>
+        </div>
+      </a>
+      <a class="adv-card" href="#journeys">
+        <div class="adv-card-img" style="background-image:url('images/easter-island.jpg')">
+          <span class="adv-card-num">08 / 08</span>
+        </div>
+        <div class="adv-card-meta">
+          <span class="adv-card-title" data-i18n-en="Rapa Nui" data-i18n-es="Rapa Nui">Rapa Nui</span>
+          <span class="adv-card-tag" data-i18n-en="5 days · Island" data-i18n-es="5 días · Isla">5 days · Island</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEYS (full-bleed carousel) ============ -->
+<section class="journeys" id="journeys">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow" data-i18n-en="The Four Journeys" data-i18n-es="Los Cuatro Viajes">The Four Journeys</span>
+        <h2 data-i18n-en="One country. Four worlds." data-i18n-es="Un país. Cuatro mundos.">One country. Four worlds.</h2>
+      </div>
+    </div>
+  </div>
+
+  <div class="journey-stage" id="journeyStage">
+    <div class="journey-slide is-active" data-loc="Patagonia" data-image="hero-patagonia.jpg" style="background-image:url('images/hero-patagonia.jpg')"></div>
+    <div class="journey-slide" data-loc="Atacama" data-image="atacama-stars.jpg" style="background-image:url('images/atacama-stars.jpg')"></div>
+    <div class="journey-slide" data-loc="Lake District" data-image="villarrica.jpg" style="background-image:url('images/villarrica.jpg')"></div>
+    <div class="journey-slide" data-loc="Easter Island" data-image="easter-island.jpg" style="background-image:url('images/easter-island.jpg')"></div>
+
+    <span class="journey-pill" id="journeyPill" data-i18n-en="Patagonia · 51°S" data-i18n-es="Patagonia · 51°S">Patagonia · 51°S</span>
+
+    <article class="journey-panel" id="journeyPanel">
+      <span class="eyebrow" data-i18n-en="Journey · 01" data-i18n-es="Viaje · 01">Journey · 01</span>
+      <h3 data-i18n-en="Patagonia, the long quiet." data-i18n-es="Patagonia, el largo silencio.">Patagonia, the long quiet.</h3>
+      <p data-i18n-en="Seven days through Torres del Paine — wind, granite, and the kind of distance that makes a person small in the right way."
+         data-i18n-es="Siete días por las Torres del Paine — viento, granito y la distancia que vuelve pequeña a una persona, en el buen sentido.">
+        Seven days through Torres del Paine — wind, granite, and the kind of distance that makes a person small in the right way.
+      </p>
+      <a href="#contact" class="cta-inline" data-i18n-en="Explore Patagonia →" data-i18n-es="Explorar Patagonia →">Explore Patagonia <span class="arr">→</span></a>
+    </article>
+
+    <div class="journey-controls">
+      <span class="journey-counter" id="journeyCounter">01 / 04</span>
+      <div class="rail-nav">
+        <button class="rail-btn" id="jPrev" aria-label="Previous">←</button>
+        <button class="rail-btn" id="jNext" aria-label="Next">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GUIDES (light parchment breath) ============ -->
+<section class="guides section-light" id="guides">
+  <div class="container">
+    <div class="guides-grid">
+      <div class="guides-text">
+        <span class="eyebrow" data-i18n-en="Atelier · The Guides" data-i18n-es="Estudio · Los Guías">Atelier · The Guides</span>
+        <h2 data-i18n-en="Meet the people who know the route." data-i18n-es="Conozca a quienes conocen el camino.">Meet the people who know the route.</h2>
+        <p data-i18n-en="Our guides are climbers, sommeliers, astronomers, and arrieros. They were born here. They are why our travellers come back."
+           data-i18n-es="Nuestros guías son escaladores, sommeliers, astrónomos y arrieros. Nacieron aquí. Son la razón por la que nuestros viajeros vuelven.">
+          Our guides are climbers, sommeliers, astronomers, and arrieros. They were born here. They are why our travellers come back.
+        </p>
+        <p data-i18n-en="Each journey is paired with one principal guide — the right person for your terrain — supported by a small, hand-picked team."
+           data-i18n-es="Cada viaje se acompaña de un guía principal — la persona adecuada para su terreno — apoyado por un pequeño equipo seleccionado a mano.">
+          Each journey is paired with one principal guide — the right person for your terrain — supported by a small, hand-picked team.
+        </p>
+        <a href="#contact" class="cta-inline" data-i18n-en="Meet the Atelier →" data-i18n-es="Conocer el Estudio →">Meet the Atelier <span class="arr">→</span></a>
+      </div>
+      <div class="guides-image">
+        <img id="guideImage" src="images/atacama-valley.jpg" alt="Atacama guide at the Valley of the Moon" />
+      </div>
+    </div>
+
+    <div class="guides-thumbs">
+      <button class="guide-thumb is-active" data-img="images/atacama-valley.jpg" data-name="Diego — Atacama">
+        <img src="images/atacama-valley.jpg" alt="" />
+        <span class="guide-thumb-label" data-i18n-en="Diego · Atacama" data-i18n-es="Diego · Atacama">Diego · Atacama</span>
+      </button>
+      <button class="guide-thumb" data-img="images/patagonia-2.jpg" data-name="María — Patagonia">
+        <img src="images/patagonia-2.jpg" alt="" />
+        <span class="guide-thumb-label" data-i18n-en="María · Patagonia" data-i18n-es="María · Patagonia">María · Patagonia</span>
+      </button>
+      <button class="guide-thumb" data-img="images/villarrica.jpg" data-name="Tomás — Volcanoes">
+        <img src="images/villarrica.jpg" alt="" />
+        <span class="guide-thumb-label" data-i18n-en="Tomás · Volcanoes" data-i18n-es="Tomás · Volcanes">Tomás · Volcanoes</span>
+      </button>
+      <button class="guide-thumb" data-img="images/colchagua.jpg" data-name="Sofía — Wine">
+        <img src="images/colchagua.jpg" alt="" />
+        <span class="guide-thumb-label" data-i18n-en="Sofía · Wine" data-i18n-es="Sofía · Vino">Sofía · Wine</span>
+      </button>
+      <button class="guide-thumb" data-img="images/surf-pichilemu.jpg" data-name="Mateo — Surf">
+        <img src="images/surf-pichilemu.jpg" alt="" />
+        <span class="guide-thumb-label" data-i18n-en="Mateo · Surf" data-i18n-es="Mateo · Surf">Mateo · Surf</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOP PICKS (light carousel) ============ -->
+<section class="picks section-light">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow" data-i18n-en="Top Picks · Season 2026" data-i18n-es="Selección · Temporada 2026">Top Picks · Season 2026</span>
+        <h2 data-i18n-en="Where we'd send a friend." data-i18n-es="Donde enviaríamos a un amigo.">Where we'd send a friend.</h2>
+      </div>
+      <div class="section-head-right">
+        <div class="rail-nav">
+          <button class="rail-btn" id="picksPrev" aria-label="Previous">←</button>
+          <button class="rail-btn" id="picksNext" aria-label="Next">→</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="picks-rail" id="picksRail">
+      <article class="pick-card">
+        <a class="pick-card-img" href="#contact" style="background-image:url('images/patagonia-2.jpg')" aria-label="Pehoé to Grey itinerary"></a>
+        <div class="pick-card-meta">
+          <span class="pick-card-eyebrow" data-i18n-en="Patagonia · 7 nights" data-i18n-es="Patagonia · 7 noches">Patagonia · 7 nights</span>
+          <span class="pick-card-title" data-i18n-en="Pehoé to Grey, slowly" data-i18n-es="De Pehoé a Grey, lentamente">Pehoé to Grey, slowly</span>
+          <a href="#contact" class="cta-inline pick-card-cta" data-i18n-en="View itinerary →" data-i18n-es="Ver itinerario →">View itinerary <span class="arr">→</span></a>
+        </div>
+      </article>
+      <article class="pick-card">
+        <a class="pick-card-img" href="#contact" style="background-image:url('images/atacama-stars.jpg')" aria-label="Atacama itinerary"></a>
+        <div class="pick-card-meta">
+          <span class="pick-card-eyebrow" data-i18n-en="Atacama · 4 nights" data-i18n-es="Atacama · 4 noches">Atacama · 4 nights</span>
+          <span class="pick-card-title" data-i18n-en="A week under the clearest sky" data-i18n-es="Una semana bajo el cielo más claro">A week under the clearest sky</span>
+          <a href="#contact" class="cta-inline pick-card-cta" data-i18n-en="View itinerary →" data-i18n-es="Ver itinerario →">View itinerary <span class="arr">→</span></a>
+        </div>
+      </article>
+      <article class="pick-card">
+        <a class="pick-card-img" href="#contact" style="background-image:url('images/colchagua.jpg')" aria-label="Colchagua itinerary"></a>
+        <div class="pick-card-meta">
+          <span class="pick-card-eyebrow" data-i18n-en="Colchagua · 3 nights" data-i18n-es="Colchagua · 3 noches">Colchagua · 3 nights</span>
+          <span class="pick-card-title" data-i18n-en="The estate, the cellar, the table" data-i18n-es="La estancia, la bodega, la mesa">The estate, the cellar, the table</span>
+          <a href="#contact" class="cta-inline pick-card-cta" data-i18n-en="View itinerary →" data-i18n-es="Ver itinerario →">View itinerary <span class="arr">→</span></a>
+        </div>
+      </article>
+      <article class="pick-card">
+        <a class="pick-card-img" href="#contact" style="background-image:url('images/easter-island.jpg')" aria-label="Rapa Nui itinerary"></a>
+        <div class="pick-card-meta">
+          <span class="pick-card-eyebrow" data-i18n-en="Rapa Nui · 5 nights" data-i18n-es="Rapa Nui · 5 noches">Rapa Nui · 5 nights</span>
+          <span class="pick-card-title" data-i18n-en="The far island, in full" data-i18n-es="La isla lejana, completa">The far island, in full</span>
+          <a href="#contact" class="cta-inline pick-card-cta" data-i18n-en="View itinerary →" data-i18n-es="Ver itinerario →">View itinerary <span class="arr">→</span></a>
+        </div>
+      </article>
+      <article class="pick-card">
+        <a class="pick-card-img" href="#contact" style="background-image:url('images/surf-pichilemu.jpg')" aria-label="Pichilemu itinerary"></a>
+        <div class="pick-card-meta">
+          <span class="pick-card-eyebrow" data-i18n-en="Pichilemu · 4 nights" data-i18n-es="Pichilemu · 4 noches">Pichilemu · 4 nights</span>
+          <span class="pick-card-title" data-i18n-en="Cold water, long lefts" data-i18n-es="Agua fría, izquierdas largas">Cold water, long lefts</span>
+          <a href="#contact" class="cta-inline pick-card-cta" data-i18n-en="View itinerary →" data-i18n-es="Ver itinerario →">View itinerary <span class="arr">→</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="newsletter" id="newsletter">
+  <div class="container">
+    <div class="newsletter-inner">
+      <div class="newsletter-text">
+        <span class="eyebrow" data-i18n-en="The Field Notes" data-i18n-es="Apuntes de Campo">The Field Notes</span>
+        <h2 data-i18n-en="Occasional letters from Chile." data-i18n-es="Cartas ocasionales desde Chile.">Occasional letters from Chile.</h2>
+      </div>
+      <form class="newsletter-form" id="newsletterForm" onsubmit="event.preventDefault(); this.reset(); alert('Thank you.');">
+        <input type="text" name="firstName" data-i18n-ph-en="First name" data-i18n-ph-es="Nombre" placeholder="First name" required />
+        <input type="text" name="lastName" data-i18n-ph-en="Last name" data-i18n-ph-es="Apellido" placeholder="Last name" required />
+        <input type="email" name="email" data-i18n-ph-en="Email" data-i18n-ph-es="Correo" placeholder="Email" required />
+        <button type="submit" data-i18n-en="Subscribe" data-i18n-es="Suscribirse">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-brand-line">FOUR ELEMENTS</div>
+        <p class="footer-tag" data-i18n-en="Slow, considered journeys across the four landscapes of Chile. By appointment."
+           data-i18n-es="Viajes pausados y meditados por los cuatro paisajes de Chile. Con cita previa.">
+          Slow, considered journeys across the four landscapes of Chile. By appointment.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n-en="Journeys" data-i18n-es="Viajes">Journeys</h4>
+        <ul>
+          <li><a href="#journeys" data-i18n-en="Patagonia" data-i18n-es="Patagonia">Patagonia</a></li>
+          <li><a href="#journeys" data-i18n-en="Atacama" data-i18n-es="Atacama">Atacama</a></li>
+          <li><a href="#journeys" data-i18n-en="The Lakes" data-i18n-es="Los Lagos">The Lakes</a></li>
+          <li><a href="#journeys" data-i18n-en="Easter Island" data-i18n-es="Isla de Pascua">Easter Island</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n-en="Adventures" data-i18n-es="Aventuras">Adventures</h4>
+        <ul>
+          <li><a href="#adventures" data-i18n-en="Trekking" data-i18n-es="Senderismo">Trekking</a></li>
+          <li><a href="#adventures" data-i18n-en="Stargazing" data-i18n-es="Astronomía">Stargazing</a></li>
+          <li><a href="#adventures" data-i18n-en="Wine" data-i18n-es="Vino">Wine</a></li>
+          <li><a href="#adventures" data-i18n-en="Surf" data-i18n-es="Surf">Surf</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n-en="Atelier" data-i18n-es="Estudio">Atelier</h4>
+        <ul>
+          <li><a href="#guides" data-i18n-en="The Guides" data-i18n-es="Los Guías">The Guides</a></li>
+          <li><a href="#manifesto" data-i18n-en="Philosophy" data-i18n-es="Filosofía">Philosophy</a></li>
+          <li><a href="#" data-i18n-en="Journal" data-i18n-es="Diario">Journal</a></li>
+          <li><a href="#" data-i18n-en="Press" data-i18n-es="Prensa">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n-en="Contact" data-i18n-es="Contacto">Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@fourelements.cl">hello@fourelements.cl</a></li>
+          <li><a href="#" data-i18n-en="+56 2 0000 0000" data-i18n-es="+56 2 0000 0000">+56 2 0000 0000</a></li>
+          <li><a href="#" data-i18n-en="Santiago, Chile" data-i18n-es="Santiago, Chile">Santiago, Chile</a></li>
+          <li><a href="#" data-i18n-en="By appointment" data-i18n-es="Con cita previa">By appointment</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-legal" data-i18n-en="© 2026 Four Elements Chile · A portfolio piece" data-i18n-es="© 2026 Four Elements Chile · Pieza de portafolio">
+        © 2026 Four Elements Chile · A portfolio piece
+      </div>
+      <div class="footer-social">
+        <a href="#">Instagram</a>
+        <a href="#">Vimeo</a>
+        <a href="#">Spotify</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>
